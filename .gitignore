@@ -1,0 +1,34 @@
+# Node modules
+node_modules/
+
+# Build outputs
+dist/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Editor files
+.vscode/
+.DS_Store
+.idea/
+
+# npm
+package-lock.json
+
+# TypeScript
+*.tsbuildinfo
+
+# Environment
+.env
+.env.*
+
+# Misc
+coverage/

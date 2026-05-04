@@ -1,0 +1,46 @@
+{
+    "name": "qa-data-testid-autogeneration",
+    "version": "0.1.0",
+    "description": "Nuxt module for auto-generating data-testid attributes for QA testing",
+    "type": "module",
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "import": "./dist/index.mjs",
+            "require": "./dist/index.cjs"
+        }
+    },
+    "main": "./dist/index.cjs",
+    "module": "./dist/index.mjs",
+    "types": "./dist/index.d.ts",
+    "files": [
+        "dist"
+    ],
+    "scripts": {
+        "build": "unbuild",
+        "prepack": "npm run build"
+    },
+    "dependencies": {
+        "@nuxt/kit": "^3.0.0",
+        "@vue/compiler-core": "^3.3.0",
+        "@vue/compiler-dom": "^3.3.0"
+    },
+    "devDependencies": {
+        "unbuild": "latest",
+        "typescript": "latest"
+    },
+    "keywords": [
+        "nuxt",
+        "vue",
+        "testing",
+        "qa",
+        "data-testid",
+        "auto-generation"
+    ],
+    "author": "whiteLion95",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/amanat/qa-data-testid-autogeneration-plugin"
+    }
+}

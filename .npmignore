@@ -1,0 +1,8 @@
+.git
+.gitignore
+node_modules
+*.ts
+tsconfig.json
+build.config.ts
+.github
+*.md
