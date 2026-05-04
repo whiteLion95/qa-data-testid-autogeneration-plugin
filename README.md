@@ -24,7 +24,7 @@ Nuxt module for automatically generating `data-testid` attributes on interactive
 ## Installation
 
 ```bash
-npm install @amanat/qa-data-testid-autogeneration
+npm install qa-data-testid-autogeneration
 ```
 
 ## Usage
@@ -33,7 +33,7 @@ Add to your `nuxt.config.ts`:
 
 ```typescript
 export default defineNuxtConfig({
-  modules: ['@amanat/qa-data-testid-autogeneration']
+  modules: ['qa-data-testid-autogeneration']
 })
 ```
 
